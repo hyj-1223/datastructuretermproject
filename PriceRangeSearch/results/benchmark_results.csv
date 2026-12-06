@@ -1,0 +1,5 @@
+size,distinct_prices,bst_height,bst_build_ms,hash_build_ms,bst_range_200_us,hash_range_200_us,range_speedup_bst_over_hash,bst_lookup_2000_us,hash_lookup_2000_us,lookup_speedup_hash_over_bst,bst_memory_kb,hash_memory_kb
+2500,2283,23,0.234,0.249,52.70,2049.90,38.90,251.95,128.75,1.96,89.2,87.4
+5000,4256,26,0.427,0.216,57.50,5524.25,96.07,251.05,90.90,2.76,166.3,165.1
+10000,7465,29,1.277,0.632,52.90,10523.60,198.93,242.80,86.40,2.81,295.3,297.3
+20000,12258,31,2.365,1.685,64.20,15750.00,245.33,313.00,129.05,2.43,483.4,447.1
